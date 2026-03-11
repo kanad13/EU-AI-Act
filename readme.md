@@ -78,6 +78,7 @@ This repository aims to provide clear, accessible information about the EU AI Ac
   - AI Act Explorer - [link](https://artificialintelligenceact.eu/ai-act-explorer/)
   - EU AI Act Compliance Checker - [link](https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/)
   - AI Pact [link](https://digital-strategy.ec.europa.eu/en/policies/ai-pact)
+  - Practical implementation guide for Article 50 machine-readable labeling with C2PA - [link](https://attesttrail.com/blog/eu-ai-act-c2pa-compliance)
 - **GDPR**
   - Full text of GDPR - [link](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679&qid=1728819809662)
   - GDPR summary - [link](https://eur-lex.europa.eu/EN/legal-content/summary/general-data-protection-regulation-gdpr.html)
